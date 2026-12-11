@@ -50,6 +50,12 @@ no blind dependencies   →  every library has to earn its place
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=IphoxTV&theme=dark&hide_border=true&background=0D1117&ring=FF6B35&fire=FF6B35&currStreakLabel=FF6B35" alt="GitHub streak"/>
 
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IphoxTV/IphoxTV/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IphoxTV/IphoxTV/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/IphoxTV/IphoxTV/output/github-contribution-grid-snake.svg"/>
+</picture>
+
 </div>
 
 ---
