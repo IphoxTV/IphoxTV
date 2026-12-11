@@ -1,29 +1,15 @@
 <div align="center">
 
-```
-██╗██████╗ ██╗  ██╗ ██████╗ ██╗  ██╗
-██║██╔══██╗██║  ██║██╔═══██╗╚██╗██╔╝
-██║██████╔╝███████║██║   ██║ ╚███╔╝
-██║██╔═══╝ ██╔══██║██║   ██║ ██╔██╗
-██║██║     ██║  ██║╚██████╔╝██╔╝ ██╗
-╚═╝╚═╝     ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝
-```
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:7a2e0e,100:ff6b35&height=230&section=header&text=IPHOX&fontSize=92&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Native%20systems%20%C2%B7%20languages%20%C2%B7%20worlds%20that%20remember%20you&descAlignY=60&descSize=16" width="100%" alt="IPHOX"/>
 
-### Native systems, languages, and worlds that remember you
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=FF6B35&center=true&vCenter=true&width=720&lines=Local+first.+Evidence+before+promises.;Personal+operating+systems;Custom+languages+and+compilers;Autonomous+engines%2C+bounded+by+design;Fail-closed%2C+always" alt="Typing SVG"/>
 
 I build local, deterministic software: personal operating systems,
 compilers, autonomous engines, and creative tools.
 No mandatory cloud, no unverified magic:
 every system has gates, evidence, and an honest way to say **NO-GO**.
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+<img src="https://komarev.com/ghpvc/?username=IphoxTV&label=Profile%20views&color=ff6b35&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
@@ -52,10 +38,19 @@ no blind dependencies   →  every library has to earn its place
 
 ## Stack
 
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cpp,c,py,cs,ts,qt,arch,windows,linux,sqlite,cmake,git,blender&theme=dark&perline=13" alt="Tech stack"/>
+
 **Native:** C++23 · C11 · Qt6/QML · SDL3 · ImGui · Win32/Direct2D · WPF
 **Systems:** Arch Linux · Windows · SQLite · named pipes · AppContainer
 **Web and bots:** TypeScript · Cloudflare Workers · D1 · Discord · Telegram
 **Tools:** CMake · Git · FFmpeg · Blender
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=IphoxTV&theme=dark&hide_border=true&background=0D1117&ring=FF6B35&fire=FF6B35&currStreakLabel=FF6B35" alt="GitHub streak"/>
+
+
+</div>
 
 ---
 
@@ -64,5 +59,7 @@ no blind dependencies   →  every library has to earn its place
 *The repositories are private. This page is the map, not the territory.*
 
 **Local first. Evidence before promises.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6b35,45:7a2e0e,100:0d1117&height=120&section=footer" width="100%" alt="footer"/>
 
 </div>
